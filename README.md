@@ -1,13 +1,9 @@
-# reaction_diff
+# Reaction-Diffusion System
 
-Reaction-diffusion — Gray-Scott model with ASCII output
+Reaction-Diffusion System — zero-dependency Python implementation.
 
 ## Usage
 
 ```bash
-python3 reaction_diff.py --help
+python3 reaction_diff.py
 ```
-
-## License
-
-MIT
